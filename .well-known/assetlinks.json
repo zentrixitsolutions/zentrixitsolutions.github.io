@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.zentrix.marketpulse", "sha256_cert_fingerprints": ["31:6B:33:38:3D:E0:EA:CE:48:0B:2B:4A:0F:3E:B9:86:70:E6:6B:FD:11:9F:18:43:B0:E8:2E:CA:D0:8E:56:4C"]}}]
